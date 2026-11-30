@@ -27,7 +27,7 @@
   "dependencies": {
     "@changesets/cli": "^2.27.1",
     "@proofgeist/fmdapi": "^3.4.1",
-    "@upstash/redis": "^1.30.0"
+    "@upstash/redis": "^1.41.1"
   },
   "peerDependencies": {
     "next-auth": "^4.24.7"
